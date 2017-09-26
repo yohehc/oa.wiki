@@ -1,0 +1,26 @@
+path: /oa/work/add
+
+.输入参数
+|===
+|参数名|类型|描述|是否必填 
+
+|name
+|String
+|作品名
+|是
+
+|typeId
+|String
+|作品描述
+|是
+
+|desc
+|String
+|作品描述
+|是
+
+|desc
+|String
+|作品描述
+|是
+|===
