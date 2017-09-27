@@ -1,0 +1,41 @@
+path:  /oa/user/login
+
+.输入参数
+|===
+|参数名|类型|描述|是否必填 
+
+|userName
+|String
+|用户名
+|是
+
+|password
+|String
+|密码
+|是
+
+|===
+
+.输出参数
+|===
+|参数名|类型|描述
+
+|error_desc
+|String
+|状态描述
+
+|error_no
+|String
+|状态码
+
+|===
+
+```ruby
+
+{
+    "error_desc": "成功",
+    "error_no": "0"
+}
+
+
+```
