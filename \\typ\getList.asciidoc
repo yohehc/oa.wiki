@@ -1,0 +1,64 @@
+path:  /oa/tag/getList
+
+path:  /oa/type/getList
+
+path:  /oa/property/getList
+
+.输入参数
+|===
+|参数名|类型|描述|是否必填 
+
+|id
+|Integer
+|id
+|否
+
+|name
+|String
+|名称
+|否
+
+
+|===
+
+.输出参数
+|===
+|参数名|类型|描述
+
+|error_desc
+|String
+|状态描述
+
+|error_no
+|String
+|状态码
+
+|list
+|Json
+|数据列表
+
+|===
+
+```ruby
+
+{
+    "list": [
+        {
+            "id": 2,
+            "name": "123",
+            "addTime": 1506517724,
+            "lastModify": 1506517724
+        },
+        {
+            "id": 3,
+            "name": "test",
+            "addTime": 1506517738,
+            "lastModify": 1506517738
+        }
+    ],
+    "error_desc": "成功",
+    "error_no": "0"
+}
+
+
+```
