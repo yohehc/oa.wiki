@@ -35,3 +35,47 @@ path: /oa/work/add
 |是
 
 |===
+
+.输入参数
+|===
+|参数名|类型|描述
+
+|error_desc
+|String
+|状态描述
+
+|error_no
+|String
+|状态码
+
+|info
+|Json
+|插入的数据信息
+
+|===
+
+```ruby
+
+{
+    "error_desc": "成功",
+    "info": {
+        "id": 8,
+        "name": "",
+        "desc": "",
+        "typeId": 0,
+        "tagId": 0,
+        "propertyId": 0,
+        "year": "",
+        "addTime": 1506512611,
+        "lastModify": 1506512611,
+        "upvoteCounts": 0,
+        "typeName": "",
+        "tagName": "",
+        "propertyName": "",
+        "galleryList": []
+    },
+    "error_no": "0"
+}
+
+end
+```
