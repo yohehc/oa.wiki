@@ -1,0 +1,57 @@
+path:  /oa/gallery/update
+
+.输入参数
+|===
+|参数名|类型|描述|是否必填 
+
+|id
+|Integer
+|图片主键id
+|是
+
+|workId
+|Integer
+|作品id
+|否
+
+|desc
+|String
+|图片描述
+|否
+
+|url
+|String
+|图片url
+|否
+
+|position
+|Integer
+|图片排序码 值越小排序越靠前 exp：0 1 2
+|否
+
+
+|===
+
+.输出参数
+|===
+|参数名|类型|描述
+
+|error_desc
+|String
+|状态描述
+
+|error_no
+|String
+|状态码
+
+|===
+
+```ruby
+
+{
+    "error_desc": "成功",
+    "error_no": "0"
+}
+
+
+```
