@@ -22,7 +22,7 @@ path:  /oa/manage/uploadImg
 
 {
     "error_desc": "成功",
-    "ur": "http://yuanhuace.oss....",
+    "url": "http://yuanhuace.oss....",
     "error_no": "0"
 }
 
