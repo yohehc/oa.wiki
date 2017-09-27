@@ -1,0 +1,49 @@
+path:  /oa/gallery/getById
+
+.输入参数
+|===
+|参数名|类型|描述|是否必填 
+
+|id
+|Integer
+|图片id
+|是
+
+|===
+
+.输出参数
+|===
+|参数名|类型|描述
+
+|error_desc
+|String
+|状态描述
+
+|error_no
+|String
+|状态码
+
+|info
+|Json
+|插入的数据信息
+
+|===
+
+```ruby
+
+{
+    "error_desc": "成功",
+    "info": {
+        "id": 2,
+        "workId": 123222,
+        "desc": "desc2",
+        "url": "url2",
+        "position": 2,
+        "addTime": 1503413246,
+        "lastModify": 1503413246
+    },
+    "error_no": "0"
+}
+
+
+```
