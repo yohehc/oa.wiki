@@ -1,0 +1,7 @@
+link:\\work\add[新增(tag/type/property)]
+
+link:\\work\update[更改(tag/type/property)]
+
+link:\\work\del[删除(tag/type/property)]
+
+link:\\work\getList[获取(tag/type/property)列表]
