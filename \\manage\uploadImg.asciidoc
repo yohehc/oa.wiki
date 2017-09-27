@@ -1,0 +1,30 @@
+path:  /oa/manage/uploadImg
+
+.输出参数
+|===
+|参数名|类型|描述
+
+|error_desc
+|String
+|状态描述
+
+|error_no
+|String
+|状态码
+
+|url
+|String
+|图片oss地址
+
+|===
+
+```ruby
+
+{
+    "error_desc": "成功",
+    "ur": "http://yuanhuace.oss....",
+    "error_no": "0"
+}
+
+
+```
