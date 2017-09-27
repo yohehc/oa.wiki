@@ -9,19 +9,24 @@ path: /oa/work/add
 |作品名
 |是
 
-|typeId
-|String
-|作品描述
-|是
-
 |desc
 |String
 |作品描述
 |是
 
+|typeId
+|String
+|typeId
+|是
+
 |propertyId
 |Integer
 |propertyId
+|是
+
+|tagId
+|Integer
+|tagId
 |是
 
 |year
