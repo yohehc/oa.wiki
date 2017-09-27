@@ -1,4 +1,4 @@
-path:  /oa/work/del
+path:  /oa/gallery/add
 
 .输入参数
 |===
