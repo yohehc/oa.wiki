@@ -62,6 +62,10 @@ path:  /oa/work/getList
 |Json
 |插入的数据信息
 
+|galleryList
+|Json
+|图片列表
+
 |===
 
 ```ruby
