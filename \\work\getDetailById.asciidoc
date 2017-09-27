@@ -53,4 +53,4 @@ path:  /oa/work/getDetailById
 }
 
 
-```path:  /oa/work/add
+```
