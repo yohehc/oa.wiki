@@ -1,1 +1,5 @@
 link:\\work[作品相关]
+
+link:\\gallery[图片相关]
+
+link:\\property[作品属性相关]
