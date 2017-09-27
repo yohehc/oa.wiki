@@ -19,8 +19,14 @@ path: /oa/work/add
 |作品描述
 |是
 
-|desc
-|String
-|作品描述
+|propertyId
+|Integer
+|propertyId
 |是
+
+|year
+|String
+|年份
+|是
+
 |===
