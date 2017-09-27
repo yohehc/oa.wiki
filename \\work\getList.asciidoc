@@ -1,0 +1,98 @@
+path:  /oa/work/getList
+
+.输入参数
+|===
+|参数名|类型|描述|是否必填 
+
+|name
+|String
+|作品名
+|否
+
+|desc
+|String
+|作品描述
+|否
+
+|typeId
+|String
+|typeId
+|否
+
+|propertyId
+|Integer
+|propertyId
+|否
+
+|tagId
+|Integer
+|tagId
+|否
+
+|year
+|String
+|年份
+|否
+
+|pageNumber
+|int
+|页号码,页码从1开始
+|否
+
+|pageSize
+|int
+|分页大小
+|否
+
+|===
+
+.输出参数
+|===
+|参数名|类型|描述
+
+|error_desc
+|String
+|状态描述
+
+|error_no
+|String
+|状态码
+
+|list
+|Json
+|插入的数据信息
+
+|===
+
+```ruby
+
+{
+    "hasNextPage": false,
+    "error_desc": "成功",
+    "thisPageNumber": 1,
+    "pageSize": 10,
+    "list": [
+        {
+            "id": 8,
+            "name": "",
+            "desc": "",
+            "typeId": 0,
+            "tagId": 0,
+            "propertyId": 0,
+            "year": "2017",
+            "addTime": 1506512611,
+            "lastModify": 1506513381,
+            "upvoteCounts": 0,
+            "typeName": "",
+            "tagName": "",
+            "propertyName": "",
+            "galleryList": []
+        }
+    ],
+    "totalCount": 1,
+    "lastPageNumber": 1,
+    "error_no": "0"
+}
+
+
+```
