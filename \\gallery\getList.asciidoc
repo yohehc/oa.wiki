@@ -1,0 +1,79 @@
+path:  /oa/gallery/getList
+
+.输入参数
+|===
+|参数名|类型|描述|是否必填 
+
+|workId
+|Integer
+|作品id
+|否
+
+|pageNumber
+|int
+|页号码,页码从1开始
+|否
+
+|pageSize
+|int
+|分页大小
+|否
+
+|===
+
+.输出参数
+|===
+|参数名|类型|描述
+
+|error_desc
+|String
+|状态描述
+
+|error_no
+|String
+|状态码
+
+|list
+|Json
+|插入的数据信息
+
+|===
+
+```ruby
+
+{
+    "list": [
+        {
+            "id": 2,
+            "workId": 123222,
+            "desc": "desc2",
+            "url": "url2",
+            "position": 2,
+            "addTime": 1503413246,
+            "lastModify": 1503413246
+        },
+        {
+            "id": 3,
+            "workId": 8,
+            "desc": "",
+            "url": "url",
+            "position": 0,
+            "addTime": 1506515354,
+            "lastModify": 1506515354
+        },
+        {
+            "id": 4,
+            "workId": 8,
+            "desc": "",
+            "url": "url",
+            "position": 1,
+            "addTime": 1506515679,
+            "lastModify": 1506515679
+        }
+    ],
+    "error_desc": "成功",
+    "error_no": "0"
+}
+
+
+```
