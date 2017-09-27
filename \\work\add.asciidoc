@@ -1,4 +1,4 @@
-path: /oa/work/add
+path:  /oa/work/add
 
 .输入参数
 |===
@@ -7,32 +7,32 @@ path: /oa/work/add
 |name
 |String
 |作品名
-|是
+|否
 
 |desc
 |String
 |作品描述
-|是
+|否
 
 |typeId
 |String
 |typeId
-|是
+|否
 
 |propertyId
 |Integer
 |propertyId
-|是
+|否
 
 |tagId
 |Integer
 |tagId
-|是
+|否
 
 |year
 |String
 |年份
-|是
+|否
 
 |===
 
