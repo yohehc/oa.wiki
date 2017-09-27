@@ -1,0 +1,11 @@
+link:\\manage\uploadImg[上传图片]
+
+link:\\gallery\add[新增作品图片]
+
+link:\\gallery\update[修改作品图片]
+
+link:\\gallery\del[删除作品图片]
+
+link:\\gallery\getList[获取作品图片列表]
+
+link:\\gallery\getById[通过id获取作品图片]
