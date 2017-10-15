@@ -1,0 +1,45 @@
+path:  /oa/wxShare/getSignature
+
+.输入参数
+|===
+|参数名|类型|描述|是否必填 
+
+|url
+|String
+|必填
+|是
+
+|===
+
+.输出参数
+|===
+|参数名|类型|描述
+
+|error_desc
+|String
+|状态描述
+
+|info
+|json
+|签名信息
+
+|error_no
+|String
+|状态码
+
+|===
+
+```ruby
+
+{
+    "error_desc": "成功",
+    "info": {
+        "signature": "e0c5482d70d73f7abaebdcd0acecd2158980ae6b",
+        "noncestr": "da2iMnqMeo1QA3uU",
+        "timestamp": 1508047611
+    },
+    "error_no": "0"
+}
+
+
+```
