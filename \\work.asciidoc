@@ -11,3 +11,5 @@ link:\\work\getDetailById[通过ID获取作品详情]
 link:\\work\upvoteCounts[点赞]
 
 link:\\work\getRecommendWorkList[获取推荐作品列表]
+
+link:\\work\getSignature[微信分享获取签名]
